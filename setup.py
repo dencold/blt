@@ -19,7 +19,7 @@ settings = {
     'install_requires': [
         'clint==0.3.3',
         'mock==1.0.1',
-        'pytest==2.5.1'
+        'pytest==9.0.3'
     ],
     'license': 'BSD',
     'classifiers': (
